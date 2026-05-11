@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FreeFrame | Legal Free Movie Finder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="FreeFrame home">
+        <span class="brand-mark" aria-hidden="true">F</span>
+        <span>FreeFrame</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#browse">Browse</a>
+        <a href="#sources">Sources</a>
+        <a href="#guide">Guide</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero-image" src="assets/cotton-candy-hero.png" alt="Cute cotton-candy movie night illustration with hearts, clouds, bows, popcorn, and a laptop" />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Cotton candy watchlist magic</p>
+          <h1 id="hero-title">Find free romance, drama, BL, and GL.</h1>
+          <p class="hero-copy">Search soft romance, Asian drama, BL/GL picks, and public-domain classics from one cute legal finder. No pirate links, no malware bait, no mystery download buttons.</p>
+          <form class="hero-search" id="heroSearch">
+            <label class="sr-only" for="movieSearch">Search movies or services</label>
+            <input id="movieSearch" type="search" placeholder="Search BL, GL, K-drama, romance..." autocomplete="off" />
+            <button type="submit">Search</button>
+          </form>
+          <div class="hero-stats" aria-label="Site highlights">
+            <span><strong>BL/GL</strong> friendly routes</span>
+            <span><strong>$0</strong> cozy-night budget</span>
+            <span><strong>100%</strong> legal sources</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="toolbar" aria-label="Movie filters">
+        <div class="filter-group" id="genreFilters" aria-label="Genre filters"></div>
+        <label class="select-label">
+          <span>Source</span>
+          <select id="providerFilter">
+            <option value="all">All sources</option>
+          </select>
+        </label>
+      </section>
+
+      <section class="browse-section" id="browse" aria-labelledby="browse-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Browse picks</p>
+            <h2 id="browse-title">Soft romance, drama, BL, and GL routes</h2>
+          </div>
+          <p id="resultCount" class="result-count" aria-live="polite"></p>
+        </div>
+        <div class="movie-grid" id="movieGrid"></div>
+      </section>
+
+      <section class="sources-section" id="sources" aria-labelledby="sources-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Where it sends you</p>
+            <h2 id="sources-title">Free sources with clear business models</h2>
+          </div>
+        </div>
+        <div class="source-grid" id="sourceGrid"></div>
+      </section>
+
+      <section class="guide-section" id="guide" aria-labelledby="guide-title">
+        <div class="guide-copy">
+          <p class="eyebrow">Quick sanity check</p>
+          <h2 id="guide-title">How to stay on the legal side</h2>
+          <p>Free movie sites are legit when they are public-domain archives, ad-supported licensed streamers, library-card services, official studio/channel pages, or cultural archives. Be wary of sites promising every new release for free, forced downloads, mirror lists, or fake player buttons.</p>
+        </div>
+        <div class="guide-panel">
+          <h3>Best search move</h3>
+          <p>Use the title with a legal guide such as JustWatch, then filter by free or ads. Availability changes by country, so the final service may vary.</p>
+          <a href="https://www.justwatch.com/us" target="_blank" rel="noreferrer">Open JustWatch</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>FreeFrame links to legal destinations only. Availability may vary by region and change over time.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
